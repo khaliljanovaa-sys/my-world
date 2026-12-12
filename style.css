@@ -1,0 +1,881 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaff;
+    color: #373047;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 8%;
+
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #8064a9;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #f4a9ca;
+}
+
+.header-decoration {
+    color: #a28abf;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #e8dafa,
+        #fce0ed,
+        #dcecff
+    );
+
+    padding: 50px 20px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.small-text {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #8064a9;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 75px);
+    font-weight: 900;
+    color: #594477;
+    line-height: 1.2;
+}
+
+.hero h1 span:first-of-type {
+    color: #d57eae;
+}
+
+.heart {
+    color: white;
+    text-shadow: 0 2px 8px rgba(150, 110, 180, 0.2);
+}
+
+.hero-description {
+    font-size: 17px;
+    color: #76628c;
+    margin-top: 22px;
+}
+
+.hero-label {
+    display: inline-block;
+
+    margin-top: 35px;
+    padding: 12px 25px;
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.35);
+
+    color: #8064a9;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* =========================
+   DECORATIONS
+========================= */
+
+.floating-star {
+    position: absolute;
+    color: white;
+    font-size: 45px;
+
+    animation: float 4s ease-in-out infinite;
+}
+
+.star-one {
+    top: 20%;
+    left: 15%;
+}
+
+.star-two {
+    top: 25%;
+    right: 18%;
+    font-size: 55px;
+    animation-delay: 1s;
+}
+
+.star-three {
+    bottom: 20%;
+    left: 22%;
+    font-size: 40px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: #8064a9;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.arrow {
+    font-size: 22px;
+}
+
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+.section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-number {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #c18bb6;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    color: #594477;
+    margin: 12px 0;
+}
+
+.section-heading h2 span {
+    color: #e6a7c9;
+}
+
+.section-heading p {
+    color: #91839d;
+    font-size: 15px;
+}
+
+
+/* =========================
+   HOBBIES CARDS
+========================= */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.hobby-card {
+    position: relative;
+    overflow: hidden;
+
+    padding: 35px 28px;
+    min-height: 300px;
+
+    border-radius: 25px;
+
+    transition: 0.3s ease;
+}
+
+.card-pink {
+    background-color: #fce0ed;
+}
+
+.card-blue {
+    background-color: #dcecff;
+}
+
+.card-purple {
+    background-color: #e8dafa;
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.card-number {
+    position: absolute;
+    top: 30px;
+    right: 28px;
+
+    font-size: 13px;
+    color: #917ba7;
+}
+
+.hobby-card h3 {
+    font-size: 21px;
+    color: #594477;
+    margin-bottom: 15px;
+}
+
+.hobby-card p {
+    font-size: 14px;
+    color: #766b83;
+}
+
+.card-decoration {
+    position: absolute;
+    bottom: 12px;
+    right: 22px;
+
+    font-size: 40px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.hobby-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(130, 100, 160, 0.15);
+}
+
+
+/* =========================
+   THINGS I LIKE
+========================= */
+
+.likes {
+    background-color: #faf5ff;
+}
+
+.likes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.like-card {
+    text-align: center;
+
+    background-color: white;
+
+    padding: 35px 25px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 25px rgba(120, 90, 150, 0.07);
+
+    transition: 0.3s;
+}
+
+.like-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.like-card h3 {
+    color: #8064a9;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.like-card p {
+    color: #91839d;
+    font-size: 14px;
+}
+
+.like-card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    position: relative;
+
+    text-align: center;
+
+    padding: 85px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #e8dafa,
+        #fce0ed
+    );
+}
+
+.contact h2 {
+    font-size: 35px;
+    color: #594477;
+    margin-bottom: 12px;
+}
+
+.contact p {
+    color: #76628c;
+}
+
+.contact-star {
+    font-size: 40px;
+    color: white;
+}
+
+.contact-decoration {
+    display: block;
+    margin-top: 25px;
+    color: #9b7fb5;
+    font-size: 13px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 8%;
+
+    background-color: #ffffff;
+
+    color: #8064a9;
+    font-size: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+
+    .hobby-grid,
+    .likes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-decoration {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaff;
+    color: #373047;
+    line-height: 1.6;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #8064a9;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #f4a9ca;
+}
+
+.header-decoration {
+    color: #a28abf;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #e8dafa,
+        #fce0ed,
+        #dcecff
+    );
+
+    padding: 50px 20px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.small-text {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #8064a9;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 75px);
+    font-weight: 900;
+    color: #594477;
+    line-height: 1.2;
+}
+
+.hero h1 span:first-of-type {
+    color: #d57eae;
+}
+
+.heart {
+    color: white;
+    text-shadow: 0 2px 8px rgba(150, 110, 180, 0.2);
+}
+
+.hero-description {
+    font-size: 17px;
+    color: #76628c;
+    margin-top: 22px;
+}
+
+.hero-label {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 25px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.35);
+    color: #8064a9;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* DECORATIONS */
+
+.floating-star {
+    position: absolute;
+    color: white;
+    font-size: 45px;
+    animation: float 4s ease-in-out infinite;
+}
+
+.star-one {
+    top: 20%;
+    left: 15%;
+}
+
+.star-two {
+    top: 25%;
+    right: 18%;
+    font-size: 55px;
+    animation-delay: 1s;
+}
+
+.star-three {
+    bottom: 20%;
+    left: 22%;
+    font-size: 40px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #8064a9;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.arrow {
+    font-size: 22px;
+}
+
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-number {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #c18bb6;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    color: #594477;
+    margin: 12px 0;
+}
+
+.section-heading h2 span {
+    color: #e6a7c9;
+}
+
+.section-heading p {
+    color: #91839d;
+    font-size: 15px;
+}
+
+
+/* HOBBIES */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.hobby-card {
+    position: relative;
+    overflow: hidden;
+    padding: 35px 28px;
+    min-height: 300px;
+    border-radius: 25px;
+    transition: 0.3s ease;
+}
+
+.card-pink {
+    background-color: #fce0ed;
+}
+
+.card-blue {
+    background-color: #dcecff;
+}
+
+.card-purple {
+    background-color: #e8dafa;
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.card-number {
+    position: absolute;
+    top: 30px;
+    right: 28px;
+    font-size: 13px;
+    color: #917ba7;
+}
+
+.hobby-card h3 {
+    font-size: 21px;
+    color: #594477;
+    margin-bottom: 15px;
+}
+
+.hobby-card p {
+    font-size: 14px;
+    color: #766b83;
+}
+
+.card-decoration {
+    position: absolute;
+    bottom: 12px;
+    right: 22px;
+    font-size: 40px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.hobby-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(130, 100, 160, 0.15);
+}
+
+
+/* THINGS I LIKE */
+
+.likes {
+    background-color: #faf5ff;
+}
+
+.likes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.like-card {
+    text-align: center;
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(120, 90, 150, 0.07);
+    transition: 0.3s;
+}
+
+.like-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.like-card h3 {
+    color: #8064a9;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.like-card p {
+    color: #91839d;
+    font-size: 14px;
+}
+
+.like-card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* CONTACT */
+
+.contact {
+    position: relative;
+    text-align: center;
+    padding: 85px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #e8dafa,
+        #fce0ed
+    );
+}
+
+.contact h2 {
+    font-size: 35px;
+    color: #594477;
+    margin-bottom: 12px;
+}
+
+.contact p {
+    color: #76628c;
+}
+
+
+/* INSTAGRAM */
+
+.instagram {
+    margin-top: 25px;
+    font-size: 15px;
+    color: #76628c;
+}
+
+.instagram a {
+    color: #a477bd;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.instagram a:hover {
+    color: #d57eae;
+    text-decoration: underline;
+}
+
+.contact-star {
+    font-size: 40px;
+    color: white;
+}
+
+.contact-decoration {
+    display: block;
+    margin-top: 25px;
+    color: #9b7fb5;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #ffffff;
+    color: #8064a9;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .hobby-grid,
+    .likes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-decoration {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact h2 {
+        font-size: 27px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+}
